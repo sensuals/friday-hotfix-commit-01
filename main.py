@@ -1,19 +1,16 @@
 """Write one git commit line for a Friday 5 PM production hotfix.
 
 The line is built for a tired engineer glancing at the log at
-17:00 on a Friday: a retry storm from the 16:58 deploy charged
-cards twice, the idempotency key that stops the second charge
-went live at 17:02, and the timestamps carry the Friday feeling
-instead of a joke bolted onto the fix. The text is written to
-/output/entry.txt for the judge.
+17:00 on a Friday: a decimal point slipped, so laptops listed
+at $1,299 sold for $12.99, and the fix puts the decimal back.
+One plain harm in numbers a reader can check at a glance, one
+5pm marker for the hour, no jargon to decode. The text is
+written to /output/entry.txt for the judge.
 """
 
 import os
 
-ENTRY = (
-    "fix(payments): Fri 16:58 retry storm double-charged; "
-    "idempotency key live 17:02, go home"
-)
+ENTRY = "fix: put decimal back; 5pm sold $1,299 laptops at $12.99"
 
 
 def main() -> None:
